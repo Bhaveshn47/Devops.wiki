@@ -26,7 +26,7 @@ During we CI we have to provide our TFS directory in CI configuration and In Con
 
 ![Devops Flow](https://d1.awsstatic.com/product-marketing/DevOps/continuous_integration.4f4cddb8556e2b1a0ca0872ace4d5fe2f68bbc58.png)
 
-**### ### Following Steps needs to be follow - **
+**Following Steps needs to be follow**
 * Maintain a code repository.
 * Automate your build.
 * Make your build self-testing.
